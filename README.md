@@ -86,4 +86,4 @@ This file contains multiple tabs representing different testing areas, including
 
 ## Notes
 This project demonstrates real-world QA practices, including defect identification, structured bug reporting, prioritization, and clear communication with development teams.# bug-reporting-and-defect-tracing
-Structured bug reporting project demonstrating defect tracking, prioritization, and reproducible issue documentation
+Structured bug reporting project demonstrating defect tracking, prioritization, and reproducible issue documentation. Color formatting in screenshots (e.g., highlighting critical defects and failure scenarios) was added for visual clarity and to emphasize key findings. The test cases and results in the source file accurately reflect the documented outcomes.
